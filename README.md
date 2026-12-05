@@ -5,6 +5,14 @@ Introduction: Full-stack developer from Egypt 🇪🇬 building web apps with Dj
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-hany-3b985531b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mh6981519@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/201006217906?text=Hi%20Mohammed%20Hany)
 
+# 🎓 Certifications:
+Course completion certificates from Huawei ICT Academy. These certify completion of the course, not passing the Huawei certification exam.
+
+- **Overview of AI (Arabic)** - Huawei ICT Academy - 2025-12-27 - Certificate No. ICT20251227015140
+- **Development and Basic Concepts of Cloud Computing (Arabic)** - Huawei ICT Academy - 2026-01-19 - Certificate No. ICT20260119010633
+- **Data Management and Analysis (CRA Training Program)** - Huawei ICT Academy - 2026-01-21 - Certificate No. ICTCRA20260121019916
+- **Information Representation and Data Organization** - Huawei ICT Academy - 2026-01-25 - Certificate No. ICT20260125013856
+
 # 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 # 📊 GitHub Stats:
