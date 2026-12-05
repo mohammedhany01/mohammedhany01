@@ -6,7 +6,7 @@ Introduction: Full-stack developer from Egypt 🇪🇬 building web apps with Dj
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-hany-3b985531b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mh6981519@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/201006217906?text=Hi%20Mohammed%20Hany)
 
 # 🎓 Certifications:
-Course completion certificates from Huawei ICT Academy. These certify completion of the course, not passing the Huawei certification exam.
+Course completion certificates from Huawei ICT Academy and Cisco Networking Academy. These certify completion of the courses, not passing a vendor certification exam.
 
 - **Overview of AI (Arabic)** - Huawei ICT Academy - 2025-12-27 - Certificate No. ICT20251227015140
 - **Development and Basic Concepts of Cloud Computing (Arabic)** - Huawei ICT Academy - 2026-01-19 - Certificate No. ICT20260119010633
