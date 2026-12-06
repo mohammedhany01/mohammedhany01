@@ -1,9 +1,22 @@
 # 💫 About Me:
-Introduction: Full-stack developer from Egypt 🇪🇬 building web apps with Django, DRF and React.<br>🔭 I'm currently working on: Full-stack web apps and polishing my React portfolio.<br>👯 I'm looking to collaborate on: Django and React projects.<br>🤝 I'm looking for help with: Deployment and system design.<br>🌱 I'm currently learning: Advanced React and Django REST Framework.<br>💬 Ask me about: Django, React, Bootstrap and Python.
+Full-stack developer from Egypt 🇪🇬 building web apps with Django, DRF and React.<br>🔭 I'm currently working on: Full-stack web apps and polishing my React portfolio.<br>👯 I'm looking to collaborate on: Django and React projects.<br>🤝 Open to: junior full-stack roles and freelance Django / React work.<br>🌱 I'm currently learning: Advanced React and Django REST Framework.<br>💬 Ask me about: Django, React, Bootstrap and Python.
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-hany-3b985531b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mh6981519@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/201006217906?text=Hi%20Mohammed%20Hany)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammedhany01) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mh6981519@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/201006217906?text=Hi%20Mohammed%20Hany)
+
+## 🚀 Featured Projects
+
+| Project | What it is | Live demo |
+| --- | --- | --- |
+| [Portofolio](https://github.com/mohammedhany01/Portofolio) | Personal portfolio in React + Vite: a voice-and-mic character, a reflex mini-game, project cards and a business card page | [Demo](https://mohammedhany01.github.io/Portofolio/) |
+| [Clinic-System](https://github.com/mohammedhany01/Clinic-System) | Clinic management: Django REST API for patients, doctors, schedules and price offers | [Demo](https://clinic-system-h669.onrender.com) |
+| [DentalCare](https://github.com/mohammedhany01/DentalCare) | Dental clinic system: Django + DRF API with a React front end | [Demo](https://dentalcare-zerox.vercel.app) |
+| [Kanban-Board](https://github.com/mohammedhany01/Kanban-Board) | Trello-style board: Django REST API with JWT auth and per-user boards, React drag-and-drop front end, API tests and Docker | [Demo](https://kanban-board-zerox.vercel.app) |
+| [Resturant](https://github.com/mohammedhany01/Resturant) | Restaurant website with an online menu and ordering, built with Django and DRF | [Demo](https://resturant-zerox.vercel.app/customer/) |
+| [Cinema](https://github.com/mohammedhany01/Cinema) | Movies and TV shows browser built with React and the TMDB API | [Demo](https://cenima-orcin.vercel.app) |
+
+The clinic demo runs on a free server, so its first load can take up to a minute.
 
 # 🎓 Certifications:
 Course completion certificates from Huawei ICT Academy and Cisco Networking Academy. These certify completion of the courses, not passing a vendor certification exam.
@@ -21,11 +34,3 @@ Course completion certificates from Huawei ICT Academy and Cisco Networking Acad
 ![](https://github-readme-stats.shion.dev/api?username=mohammedhany01&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mohammedhany01&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mohammedhany01&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mohammedhany01&theme=default&no-frame=false&no-bg=true&margin-w=4)
-
----
-[![](https://komarev.com/ghpvc/?username=mohammedhany01&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
